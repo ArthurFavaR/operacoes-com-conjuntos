@@ -245,10 +245,10 @@ O manual completo (instalação passo a passo, manual de uso, conceitos matemát
 
 ## Autoria
 
-- **Aluno(s):** _[preencher]_
-- **Professor(a):** _[preencher]_
-- **Disciplina:** Matemática Discreta
-- **Instituição:** _[preencher]_
+- **Aluno(s):** Arthur Fava Ribas
+- **Professor(a):** Marcelo Goulart
+- **Disciplina:** Estrutura de dados
+- **Instituição:** Centro Universitário Unifacvest
 
 ## Licença
 
