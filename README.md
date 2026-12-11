@@ -1,8 +1,8 @@
 # Operações com Conjuntos em C
 
-Sistema interativo de terminal, escrito em linguagem C, que aplica conceitos de **Matemática Discreta**: operações com conjuntos, busca linear, ordenação com Bubble Sort, relações binárias e classificação de funções.
+Sistema interativo de terminal, escrito em linguagem C, que aplica conceitos de **Estrutura de Dados**: operações com conjuntos, busca linear, ordenação com Bubble Sort, relações binárias e classificação de funções.
 
-> Trabalho acadêmico da disciplina de Matemática Discreta.
+> Trabalho acadêmico da disciplina de Estrutura de Dados.
 
 ---
 
