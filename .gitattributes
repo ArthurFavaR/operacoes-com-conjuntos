@@ -1,0 +1,5 @@
+# Normaliza as quebras de linha dos arquivos de texto no repositório
+* text=auto
+
+# Arquivos binários
+*.docx binary

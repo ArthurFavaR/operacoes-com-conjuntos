@@ -1,0 +1,47 @@
+# Compila o programa e executa os exemplos no Ubuntu e no Windows
+# a cada envio (push) ao GitHub. O resultado aparece na aba "Actions".
+name: Compilação e testes
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  compilar:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Versão do GCC
+        run: gcc --version
+
+      - name: Compilar (avisos tratados como erros)
+        run: gcc -std=c99 -Wall -Wextra -pedantic -Werror src/main.c -o conjuntos
+
+      - name: Executar os exemplos
+        run: |
+          for arquivo in exemplos/*.txt; do
+            echo "== $arquivo"
+            ./conjuntos < "$arquivo" > saida.txt
+            grep -q "Encerrando o programa" saida.txt
+          done
+
+      - name: Conferir resultados matemáticos
+        run: |
+          ./conjuntos < exemplos/01_demonstracao.txt > saida.txt
+          grep -F "A ∪ B = {3, 1, 5, 2, 4, 8, 6, 7}" saida.txt
+          grep -F "A ∩ B = {5, 4}" saida.txt
+          grep -F "A - B = {3, 1, 2}" saida.txt
+          grep -F "B - A = {8, 6, 7}" saida.txt
+          grep -F "A' = {6, 7, 8, 9, 10}" saida.txt
+          grep -F "B' = {1, 2, 3, 9, 10}" saida.txt
+          grep -F "Depois: {1, 2, 3, 4, 5}" saida.txt
+          grep -F "f é injetora e sobrejetora" saida.txt

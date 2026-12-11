@@ -1,0 +1,33 @@
+# ---- Executáveis e arquivos gerados pela compilação ----
+conjuntos
+conjuntos.exe
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+
+# ---- Arquivos temporários e de depuração ----
+*.tmp
+*.log
+*.dSYM/
+
+# ---- Arquivos temporários do Word (gerados ao abrir o .docx) ----
+~$*.docx
+
+# ---- Editores e IDEs ----
+.vscode/
+.idea/
+*.swp
+*~
+*.code-workspace
+*.cbp
+*.layout
+*.depend
+
+# ---- Arquivos do sistema operacional ----
+.DS_Store
+Thumbs.db
+desktop.ini
